@@ -1,0 +1,2 @@
+# Dapr 1.19+ bundles Workflow as the 'workflow' extra; no legacy dapr-ext-workflow.
+dapr[workflow]>=1.19.0
