@@ -21,9 +21,10 @@ class ActivityTests(unittest.TestCase):
             {"toy": "ROBOT", "weightGrams": 2100, "defective": False},
         )
 
-    def test_unknown_toy_rejected(self):
-        with self.assertRaises(ValueError):
-            pipeline.manufacture(None, "SPACESHIP")
+    def test_unknown_toy_is_a_defective_result(self):
+        self.assertEqual(pipeline.manufacture(None, "SPACESHIP"),
+                         {"toy": "SPACESHIP", "weightGrams": 0, "defective": True})
+        self.assertTrue(pipeline.manufacture(None, ["invalid"])["defective"])
 
     def test_manifest_uses_activity_results(self):
         activity_results = [pipeline.manufacture(None, toy) for toy in

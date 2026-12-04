@@ -10,6 +10,8 @@ Implementation for [Diagrid Advent of Workflow issue #9](https://github.com/diag
 - `tests/test_pipeline.py` — offline tests for catalogue values, the expected manifest, schedule-before-join ordering, and Dapr registration names.
 - `requirements.txt` — Dapr Python Workflow SDK dependency.
 
+Unknown or malformed toy codes are returned as defective with a placeholder weight of 0 grams, rather than throwing. The challenge's fixed input contains only known codes.
+
 ## Expected manifest for the fixed input
 
 ```json

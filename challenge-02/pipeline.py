@@ -14,9 +14,12 @@ TOY_CATALOGUE = {
 
 def manufacture(_ctx, toy_code: str) -> dict:
     """Activity: manufacture one catalogue toy and report its result."""
-    if toy_code not in TOY_CATALOGUE:
-        raise ValueError(f"unknown toy code: {toy_code!r}")
-    return {"toy": toy_code, **TOY_CATALOGUE[toy_code]}
+    # Unknown or malformed codes are represented as defective, not exceptions.
+    # Their weight is unknown, so zero is a conservative placeholder.
+    item = TOY_CATALOGUE.get(toy_code) if isinstance(toy_code, str) else None
+    if item is None:
+        return {"toy": toy_code, "weightGrams": 0, "defective": True}
+    return {"toy": toy_code, **item}
 
 
 def build_manifest(crate_id: str, results: list[dict]) -> dict:
