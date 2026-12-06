@@ -1,0 +1,10 @@
+{
+  "childId": "C-104",
+  "child": "Bo",
+  "deeds": [
+    { "deed": "shared sledge", "points": 20 },
+    { "deed": "fed reindeer", "points": 15 },
+    { "deed": "snowball at elf", "points": -10 },
+    { "deed": "tidied workshop", "points": 25 }
+  ]
+}
