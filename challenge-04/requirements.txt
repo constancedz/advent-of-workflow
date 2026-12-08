@@ -1,0 +1,2 @@
+# Dapr 1.19+ bundles Workflow as the workflow extra.
+dapr[workflow]>=1.19.0
