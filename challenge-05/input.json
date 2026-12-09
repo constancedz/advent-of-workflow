@@ -1,0 +1,8 @@
+{
+  "planId": "PLAN-24",
+  "districts": [
+    {"district": "north-ridge", "households": 120},
+    {"district": "glacier-bay", "households": 75},
+    {"district": "aurora-flats", "households": 210}
+  ]
+}
