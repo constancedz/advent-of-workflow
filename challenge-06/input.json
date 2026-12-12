@@ -1,0 +1,12 @@
+{
+  "bankId": "B-3",
+  "tubes": [
+    {"tubeId": "T1", "failFirst": 2},
+    {"tubeId": "T2", "failFirst": 0},
+    {"tubeId": "T3", "failFirst": 1},
+    {"tubeId": "T4", "failFirst": 0},
+    {"tubeId": "T5", "failFirst": 2},
+    {"tubeId": "T6", "failFirst": 0}
+  ],
+  "supplier": "closed"
+}
