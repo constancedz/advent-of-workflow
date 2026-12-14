@@ -1,0 +1,9 @@
+{
+  "bookingId": "BK-12",
+  "toy": "TRAIN",
+  "quantity": 40,
+  "wrappingLine": "WL-2",
+  "sleighBay": "BAY-4",
+  "pilot": "Rudolph",
+  "pilotAvailable": false
+}
