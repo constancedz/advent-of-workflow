@@ -1,0 +1,5 @@
+{
+  "missionId": "XMAS-26",
+  "stages": ["fuel", "align-gyros", "warm-engines"],
+  "holdSeconds": 30
+}
