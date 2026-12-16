@@ -18,7 +18,28 @@ dapr init
 dapr run --app-id mission-control --dapr-grpc-port 50001 -- python run.py
 ```
 
-The API binds to `127.0.0.1:8000` only. Start the Dapr Dev Dashboard separately (`diagrid-dev-dashboard`); it should discover the running app. No database or external service is used.
+The API binds to `127.0.0.1:8000` only. Start the Dapr Dev Dashboard separately; it should discover the running app. No database or external service is used.
+
+### Windows PowerShell setup
+
+Start Docker Desktop first. Install the Dapr CLI with `winget install Dapr.CLI` (or update it with `winget upgrade Dapr.CLI`), then check `dapr --version` and make sure both CLI and runtime are 1.19+. Start Docker Desktop, then open an elevated PowerShell and run `dapr init`. In another PowerShell, install the local Dev Dashboard using its official installer and start it on the default port 9090:
+
+```powershell
+iwr -useb https://raw.githubusercontent.com/diagridio/dev-dashboard/main/scripts/install.ps1 | iex
+diagrid-dev-dashboard
+```
+
+If PowerShell cannot find `diagrid-dev-dashboard` after installation, reopen the terminal so the updated PATH is loaded. From the repository's `challenge-08` folder, create and activate the Python environment and start the app:
+
+```powershell
+py -3 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+dapr --version
+dapr run --app-id mission-control --dapr-grpc-port 50001 -- python run.py
+```
+
+Keep the Dapr app running. In another terminal in the same folder, run `python exercise.py`. The run and screenshot-first purge process are described below.
 
 ## API
 
