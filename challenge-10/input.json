@@ -1,0 +1,8 @@
+{
+  "batchId": "BATCH-19",
+  "crates": [
+    { "crateId": "C1", "toys": ["TRAIN", "DOLL", "KITE", "ROBOT"] },
+    { "crateId": "C2", "toys": ["DRUM", "BLOCKS", "PUZZLE", "DOLL"] },
+    { "crateId": "C3", "toys": ["ROBOT", "TRAIN", "BLOCKS", "KITE"] }
+  ]
+}
