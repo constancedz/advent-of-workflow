@@ -1,0 +1,12 @@
+version: 1
+apps:
+  - appID: station
+    appDirPath: ./station
+    daprHTTPPort: 3500
+    daprGRPCPort: 50001
+    command: ["python", "run.py"]
+  - appID: southern-workshop
+    appDirPath: ./southern_workshop
+    daprHTTPPort: 3501
+    daprGRPCPort: 50002
+    command: ["python", "run.py"]
